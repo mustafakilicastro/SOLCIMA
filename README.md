@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![IDE](https://img.shields.io/badge/IDE-PyCharm-000000?logo=pycharm)
 
-**SOLCIMA**, güneş gözlem görüntülerinden (özellikle SOHO/MDI-HMI ve benzeri tam disk süreklilik şiddeti $I_c$ ile manyetogram $B$ verilerinden) güneş lekelerinin ve ilişkili **manyetik alan** bölgelerinin tespiti, umbra/penumbra eşikleme (thresholding), kenar kararması (limb darkening) düzeltmesi, Stonyhurst heliografik koordinat dönüşümü ve Maunder kelebek diyagramı üretimi için geliştirilen modüler bir Python analiz aracıdır.
+**SOLCIMA**, güneş gözlem görüntülerinden (özellikle SOHO/MDI-HMI ve benzeri tam disk süreklilik şiddeti $I_c$ ile manyetogram $B$ verilerinden) güneş lekelerinin ve ilişkili **manyetik alan** bölgelerinin tespiti, umbra/penumbra eşikleme (thresholding), kenar kararması (limb darkening) düzeltmesi, Stonyhurst heliografik koordinat dönüşümü ve kelebek diyagramı üretimi için geliştirilen modüler bir Python analiz aracıdır.
 
 > [!WARNING]
 > **Geliştirme ve Test Aşaması Bildirimi (Alpha / Testing Phase):**
